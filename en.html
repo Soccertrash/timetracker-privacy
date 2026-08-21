@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — TimeTracker</title>
+<style>
+  :root {
+    color-scheme: light dark;
+  }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 1.5rem;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #ffffff;
+  }
+  h1 { font-size: 1.6rem; }
+  h2 {
+    font-size: 1.2rem;
+    margin-top: 2rem;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 0.3rem;
+  }
+  .stand { color: #555; font-style: italic; margin-top: -0.5rem; }
+  .lang-switch { margin: 1rem 0 2rem; }
+  a { color: #0b5fff; }
+  ul { padding-left: 1.3rem; }
+  footer { margin-top: 3rem; color: #555; font-size: 0.9rem; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #121212; color: #e6e6e6; }
+    h2 { border-bottom-color: #333; }
+    .stand, footer { color: #aaa; }
+    a { color: #7fb0ff; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy — TimeTracker</h1>
+<p class="stand">Last updated: 2026-08-21</p>
+
+<p class="lang-switch">This page is also available in <a href="index.html">German / auf Deutsch</a>.</p>
+
+<h2 id="controller">Data Controller</h2>
+<p>
+The party responsible for data processing in connection with the TimeTracker app is:
+</p>
+<p>
+<strong>Manfred Pauli</strong><br>
+E-mail: <a href="mailto:soccertrash.dev@gmail.com">soccertrash.dev@gmail.com</a>
+</p>
+<p>
+No postal address is listed here on purpose. For any question about this app
+or this privacy policy, the e-mail address above is the right way to reach out.
+</p>
+
+<h2 id="summary">Summary</h2>
+<p>
+TimeTracker is built so that the developer <strong>receives, collects, and stores
+nothing</strong>. All time-tracking data stays on the user's own device — or, only
+if the user explicitly chooses it, in their own cloud account (Google Drive or
+iCloud). The developer runs no server of their own and never has access to
+this data.
+</p>
+<p>
+That is not the same as "the app stores no data" — the app does store data,
+locally on the device. The distinction is: that data never reaches the
+developer.
+</p>
+
+<h2 id="local-data">Local Storage</h2>
+<p>
+All time-tracking data — projects, entries, timestamps, settings — is stored
+in a local <strong>Isar</strong> database directly on the device. This database
+does not leave the device on its own and is never transmitted to the
+developer. There is no background service sending it anywhere.
+</p>
+
+<h2 id="google-drive">Google Drive Backup (Android)</h2>
+<p>
+On Android, TimeTracker optionally offers a backup via Google Drive. This
+feature is <strong>opt-in</strong> — it only happens when the user actively
+triggers it — and <strong>user-initiated</strong> for every single backup run.
+</p>
+<p>
+Technically, this requests exactly one permission scope:
+<code>drive.appdata</code> (<code>https://www.googleapis.com/auth/drive.appdata</code>).
+The backup file is written to the hidden, app-specific <code>appDataFolder</code>
+space — inside <strong>the user's own Google account</strong>. With this scope the
+app cannot see the rest of the user's Drive content, and the developer can
+never see the backup. This document makes no sensitivity classification for
+that scope.
+</p>
+
+<h2 id="icloud">iCloud Backup (iOS)</h2>
+<p>
+On iOS, TimeTracker correspondingly offers an optional, likewise opt-in and
+user-initiated backup via iCloud. This backup, too, is written exclusively
+into the user's own iCloud container and is governed by Apple's own privacy
+terms. The developer has no access to it.
+</p>
+
+<h2 id="notifications">Notifications</h2>
+<p>
+TimeTracker can show an end-of-day reminder directly on the device. This runs
+entirely locally — there is no push server, no device token, and nothing
+leaves the device for it. On Android the app declares exactly two permissions
+for this: <code>RECEIVE_BOOT_COMPLETED</code>, so the reminder is re-armed after
+the device restarts, and <code>SCHEDULE_EXACT_ALARM</code>, so it fires at the
+exact time.
+</p>
+
+<h2 id="export">Export and Sharing</h2>
+<p>
+TimeTracker can export time-tracking data as <strong>PDF</strong> or
+<strong>CSV</strong>. The resulting file is either handed to the operating
+system's own share sheet or saved to a location the user picks themselves.
+What happens to the exported file afterwards is entirely the user's own
+choice — outside the app's control.
+</p>
+
+<h2 id="feedback">Feedback</h2>
+<p>
+The app has an in-app feedback link. It opens the user's own mail app via a
+<code>mailto</code> link, addressed to
+<a href="mailto:soccertrash.dev@gmail.com">soccertrash.dev@gmail.com</a>. The
+app itself sends no e-mail — that is handled by the user's own mail provider.
+Device and app-version information is read locally only to prefill this
+mail; the app never transmits this information anywhere itself — it is only
+shared once the user sends the mail.
+</p>
+
+<h2 id="no-tracking">No Tracking</h2>
+<p>
+TimeTracker contains no analytics software, no crash reporting, no
+advertising, and no tracking SDK of any kind. There is no server operated by
+the developer for anything to be sent to. This claim is backed by an audit of
+every dependency, maintained in the app's own source-code repository.
+</p>
+
+<h2 id="deletion">Deletion</h2>
+<p>
+Local data can be deleted by deleting individual entries in the app or by
+uninstalling the app entirely — either removes the local Isar database. A
+Google Drive backup can be removed through the user's own Google account:
+Drive settings -&gt; "Manage apps" ("Apps verwalten" in the German-language
+UI) -&gt; select TimeTracker -&gt; remove access and associated data. An
+iCloud backup can likewise be managed and deleted through the device's own
+iCloud settings.
+</p>
+
+<h2 id="rights">Data Subject Rights</h2>
+<p>Under the GDPR, the following rights generally apply:</p>
+<ul>
+  <li>Art. 15 — Right of access</li>
+  <li>Art. 16 — Right to rectification</li>
+  <li>Art. 17 — Right to erasure</li>
+  <li>Art. 18 — Right to restriction of processing</li>
+  <li>Art. 20 — Right to data portability</li>
+  <li>Art. 21 — Right to object</li>
+</ul>
+<p>
+Because the developer holds no personal data belonging to the user, there is
+nothing for the developer to disclose, correct, export, or erase — these
+rights are, in practice, exercised directly on the user's own device or in
+their own cloud account, for instance by deleting entries or a backup. For
+any question about this, the contact address above remains available. Users
+also have the right to lodge a complaint with a data protection supervisory
+authority.
+</p>
+
+<h2 id="legal-basis">Legal Basis</h2>
+<p>
+For the opt-in cloud backup (Google Drive or iCloud), the legal basis is
+<strong>Art. 6(1)(a) GDPR — consent</strong>. This consent is given by actively
+using the backup feature and can be withdrawn at any time by simply not
+using it, or by deleting the backup. For everything else, only local
+processing on the device takes place, entirely under the user's own control —
+the developer processes no data at all for these features.
+</p>
+
+<h2 id="children">Children</h2>
+<p>
+TimeTracker is not directed at children under 13 and contains no
+child-specific features.
+</p>
+
+<h2 id="changes">Changes</h2>
+<p>
+Changes to this privacy policy are published as a new version of this page
+with an updated last-updated date. The version history lives in the app's
+own source-code repository.
+</p>
+
+<footer>
+<p><a href="index.html">German / auf Deutsch</a></p>
+</footer>
+
+</body>
+</html>

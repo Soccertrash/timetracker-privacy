@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung — TimeTracker</title>
+<style>
+  :root {
+    color-scheme: light dark;
+  }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 1.5rem;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #ffffff;
+  }
+  h1 { font-size: 1.6rem; }
+  h2 {
+    font-size: 1.2rem;
+    margin-top: 2rem;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 0.3rem;
+  }
+  .stand { color: #555; font-style: italic; margin-top: -0.5rem; }
+  .lang-switch { margin: 1rem 0 2rem; }
+  a { color: #0b5fff; }
+  ul { padding-left: 1.3rem; }
+  footer { margin-top: 3rem; color: #555; font-size: 0.9rem; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #121212; color: #e6e6e6; }
+    h2 { border-bottom-color: #333; }
+    .stand, footer { color: #aaa; }
+    a { color: #7fb0ff; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Datenschutzerklärung — TimeTracker</h1>
+<p class="stand">Stand: 2026-08-21</p>
+
+<p class="lang-switch">Diese Seite gibt es auch auf <a href="en.html">Englisch / in English</a>.</p>
+
+<h2 id="controller">Verantwortlicher</h2>
+<p>
+Verantwortlich für die Datenverarbeitung im Zusammenhang mit der App TimeTracker ist:
+</p>
+<p>
+<strong>Manfred Pauli</strong><br>
+E-Mail: <a href="mailto:soccertrash.dev@gmail.com">soccertrash.dev@gmail.com</a>
+</p>
+<p>
+Eine Postanschrift wird hier bewusst nicht genannt. Für alle Anfragen zu dieser App
+und dieser Datenschutzerklärung ist die oben genannte E-Mail-Adresse der richtige Weg.
+</p>
+
+<h2 id="summary">Kurzfassung</h2>
+<p>
+TimeTracker ist so gebaut, dass der Entwickler selbst <strong>nichts empfängt, nichts
+sammelt und nichts speichert</strong>. Alle Zeiterfassungsdaten bleiben auf dem Gerät der
+Nutzerin oder des Nutzers — oder, wenn ausdrücklich gewünscht, in deren eigenem
+Cloud-Konto (Google Drive bzw. iCloud). Der Entwickler betreibt keinen eigenen
+Server und hat zu keinem Zeitpunkt Zugriff auf diese Daten.
+</p>
+<p>
+Das ist nicht dasselbe wie "die App speichert keine Daten" — die App speichert
+sehr wohl Daten, nämlich lokal auf dem Gerät. Der Unterschied ist: Diese Daten
+gehen niemals an den Entwickler.
+</p>
+
+<h2 id="local-data">Lokale Speicherung</h2>
+<p>
+Alle Zeiterfassungsdaten — Projekte, Einträge, Zeitstempel, Einstellungen — werden
+in einer lokalen <strong>Isar</strong>-Datenbank direkt auf dem Gerät gespeichert. Diese
+Datenbank verlässt das Gerät nicht von selbst und wird zu keinem Zeitpunkt an den
+Entwickler übertragen. Es gibt keinen Hintergrunddienst, der diese Daten irgendwohin
+sendet.
+</p>
+
+<h2 id="google-drive">Google-Drive-Backup (Android)</h2>
+<p>
+TimeTracker bietet auf Android optional ein Backup über Google Drive an. Diese
+Funktion ist <strong>opt-in</strong> — sie passiert nur, wenn die Nutzerin oder der
+Nutzer sie aktiv anstößt — und <strong>nutzerinitiiert</strong> bei jedem einzelnen
+Backup-Vorgang.
+</p>
+<p>
+Technisch wird dafür genau ein Berechtigungs-Scope angefragt:
+<code>drive.appdata</code> (<code>https://www.googleapis.com/auth/drive.appdata</code>).
+Die Backup-Datei landet im versteckten, app-eigenen <code>appDataFolder</code>-Bereich —
+und zwar <strong>im eigenen Google-Konto der Nutzerin oder des Nutzers</strong>. Die App
+kann mit diesem Scope nicht auf den übrigen Drive-Inhalt zugreifen, und der
+Entwickler kann das Backup zu keinem Zeitpunkt einsehen. Zu diesem Scope wird
+hier keine Einstufung nach "sensibel" oder "nicht sensibel" vorgenommen.
+</p>
+
+<h2 id="icloud">iCloud-Backup (iOS)</h2>
+<p>
+Auf iOS bietet TimeTracker entsprechend ein optionales, ebenfalls opt-in und
+nutzerinitiiertes Backup über iCloud an. Auch dieses Backup landet ausschließlich
+im eigenen iCloud-Container der Nutzerin oder des Nutzers und unterliegt den
+Datenschutzbestimmungen von Apple. Der Entwickler hat keinen Zugriff darauf.
+</p>
+
+<h2 id="notifications">Benachrichtigungen</h2>
+<p>
+TimeTracker kann eine Erinnerung zum Tagesende direkt auf dem Gerät anzeigen.
+Das läuft vollständig lokal — es gibt keinen Push-Server, kein Gerätetoken und
+nichts, was das Gerät dafür verlässt. Auf Android deklariert die App dafür genau
+zwei Berechtigungen: <code>RECEIVE_BOOT_COMPLETED</code>, damit die Erinnerung nach
+einem Neustart des Geräts wieder aktiv wird, und <code>SCHEDULE_EXACT_ALARM</code>,
+damit sie zur exakten Uhrzeit ausgelöst wird.
+</p>
+
+<h2 id="export">Export und Teilen</h2>
+<p>
+TimeTracker kann Zeiterfassungsdaten als <strong>PDF</strong> oder <strong>CSV</strong>
+exportieren. Diese Datei wird entweder über das Teilen-Menü des Betriebssystems
+weitergegeben oder an einem selbst gewählten Ort gespeichert. Was danach mit der
+exportierten Datei passiert, entscheidet ausschließlich die Nutzerin oder der
+Nutzer — das liegt außerhalb der Kontrolle der App.
+</p>
+
+<h2 id="feedback">Feedback</h2>
+<p>
+In der App gibt es einen Feedback-Link. Er öffnet über einen <code>mailto</code>-Link
+die eigene Mail-App der Nutzerin oder des Nutzers, adressiert an
+<a href="mailto:soccertrash.dev@gmail.com">soccertrash.dev@gmail.com</a>. Die App
+selbst versendet keine E-Mail — das übernimmt der eigene Mail-Anbieter. Lediglich
+zur Vorbefüllung dieser Mail werden App-Version und Geräteinformationen lokal
+ausgelesen; diese Informationen werden von der App an keiner Stelle übertragen,
+sondern erst mit dem Absenden der Mail durch die Nutzerin oder den Nutzer selbst
+weitergegeben.
+</p>
+
+<h2 id="no-tracking">Kein Tracking</h2>
+<p>
+TimeTracker enthält keine Analyse-Software, kein Crash-Reporting, keine Werbung
+und kein Tracking-SDK jeglicher Art. Es gibt keinen vom Entwickler betriebenen
+Server, an den irgendetwas gesendet werden könnte. Diese Aussage ist durch ein
+Audit sämtlicher Abhängigkeiten belegt, das im Quellcode-Repository der App
+gepflegt wird.
+</p>
+
+<h2 id="deletion">Löschung</h2>
+<p>
+Lokale Daten lassen sich löschen, indem einzelne Einträge in der App gelöscht
+oder die App vollständig deinstalliert wird — beides entfernt die lokale
+Isar-Datenbank. Ein Google-Drive-Backup lässt sich über das eigene
+Google-Konto entfernen: Drive-Einstellungen -&gt; "Apps verwalten" -&gt; TimeTracker
+auswählen -&gt; Zugriff und zugehörige Daten entfernen. Ein iCloud-Backup lässt
+sich entsprechend über die eigenen iCloud-Einstellungen des Geräts verwalten
+und löschen.
+</p>
+
+<h2 id="rights">Betroffenenrechte</h2>
+<p>Nach der DSGVO stehen grundsätzlich folgende Rechte zu:</p>
+<ul>
+  <li>Art. 15 — Recht auf Auskunft</li>
+  <li>Art. 16 — Recht auf Berichtigung</li>
+  <li>Art. 17 — Recht auf Löschung</li>
+  <li>Art. 18 — Recht auf Einschränkung der Verarbeitung</li>
+  <li>Art. 20 — Recht auf Datenübertragbarkeit</li>
+  <li>Art. 21 — Widerspruchsrecht</li>
+</ul>
+<p>
+Da der Entwickler keine personenbezogenen Daten der Nutzerin oder des Nutzers
+besitzt, gibt es für den Entwickler nichts offenzulegen, zu berichtigen, zu
+exportieren oder zu löschen — diese Rechte werden faktisch direkt auf dem
+eigenen Gerät bzw. im eigenen Cloud-Konto ausgeübt, etwa durch Löschen von
+Einträgen oder eines Backups. Bei Fragen dazu steht dennoch die oben genannte
+Kontaktadresse zur Verfügung. Außerdem besteht das Recht, sich bei einer
+Datenschutz-Aufsichtsbehörde zu beschweren.
+</p>
+
+<h2 id="legal-basis">Rechtsgrundlage</h2>
+<p>
+Für das opt-in Cloud-Backup (Google Drive bzw. iCloud) ist die Rechtsgrundlage
+<strong>Art. 6 Abs. 1 lit. a DSGVO — Einwilligung</strong>. Diese Einwilligung wird
+durch die aktive Nutzung der Backup-Funktion erteilt und kann jederzeit durch
+schlichtes Nichtnutzen bzw. Löschen des Backups wieder beendet werden. Für alle
+übrigen Funktionen findet ausschließlich lokale Verarbeitung auf dem Gerät statt,
+die vollständig unter der eigenen Kontrolle der Nutzerin oder des Nutzers liegt —
+hierfür verarbeitet der Entwickler keinerlei Daten.
+</p>
+
+<h2 id="children">Kinder</h2>
+<p>
+TimeTracker richtet sich nicht gezielt an Kinder unter 13 Jahren und enthält
+keine kinderspezifischen Funktionen.
+</p>
+
+<h2 id="changes">Änderungen</h2>
+<p>
+Änderungen an dieser Datenschutzerklärung werden als neue Version dieser Seite
+mit einem aktualisierten Stand-Datum veröffentlicht. Die Versionsgeschichte
+liegt im Quellcode-Repository der App.
+</p>
+
+<footer>
+<p><a href="en.html">Englisch / in English</a></p>
+</footer>
+
+</body>
+</html>
